@@ -1,0 +1,100 @@
+  179  who | wc -l
+  180  sort < biglist
+  181  grep 'p' biglist
+  182  grep 'p' biglist | sort | cat > sorted_plist.txt
+  183  grep 'p' biglist | sort
+  184  grep 'p' biglist | sort | > sorted_plist.txt
+  185  grep 'p' biglist | sort > sorted_plist.txt
+  186  grep -h p biglist | sort > sorted_plist.txt
+  187  grep -h p list? | sort > sorted_plist.txt
+  188  nano sorted_plist.txt
+  189  ls list*
+  190  ls *list
+  191  ls ?list
+  192  ls -l
+  193  chmod go-rwx biglist
+  194  chmod a+rw biglist
+  195  chmod go-rwx science.txt
+  196  ls -l
+  197  chmod a+rw science.txt
+  198  ls -l
+  199  ps -u chd9wd
+  200  sleep 10
+  201  sleep 10 &
+  202  sleep 100
+  203  bg
+  204  jobs
+  205  fg %1
+  206  fg 1
+  207  fg 2
+  208  bg
+  209  kill [chd9wd unixstuff]2
+  210  sleep 100 &
+  211  jobs
+  212  kill [chd9wd unixstuff]1
+  213  job -l
+  214  jobs
+  215  kill [chd9wd unixstuff]1+
+  216  jobs
+  217  sleep 100 &
+  218  ps
+  219  kill 709832
+  220  kill 710232
+  221  killall -9 sleep
+  222  which myexec
+  223  wc science.txt
+  224  wc -l science.txt
+  225  diff file1 file2
+  226  diff list1 list2
+  227  fine . -science science.txt
+  228  find . -name myscript.sh
+  229  find . -name "*.sh"
+  230  du -s -h *
+  231  ls -l science.txt
+  232  gzip science.txt
+  233  ls -l
+  234  gunzip science.txt.gz
+  235  ls -l
+  236  zip science.txt/zip
+  237  zip science.txt.zip
+  238  unzip science.txt.zip
+  239  zip science.txt
+  240  unzip science.txt
+  241  tar czf mydir.tar.gz my dir
+  242  tar czf mydir.tar.gz mydir
+  243  file *
+  244  cut -d DELIM -f1,2,3 file.txt
+  245  cut -d ' ' -f1 /etc/resolv.conf
+  246  cat myfile | cut -c 80
+  247  cat science.txt | cut -c 80
+  248  sort science.txt
+  249  sort list1
+  250  uniq biglist
+  251  sort list2 | uniq
+  252  history (show command history list)
+  253  history (show command history list) (recall last command
+  254  history (show command history list) (recall last command)
+  255  history (show command history list) (recall last command) (recall last command)
+  256  grep -h p list? | sort > sorted_plist.txt
+  257  history (command history)
+  258  history
+  259  set history=100
+  260  history
+  261  echo $SHELL
+  262  echo $USER
+  263  echo $HOME
+  264  echo $PWD
+  265  echo $DISPLAY
+  266  echo $PATH
+  267  printenv | more
+  268  export VAR=valuie
+  269  export VAR=value
+  270  source envs.sh
+  271  cd
+  272  source envs.sh
+  273  echo envs.sh
+  274  echo $ncpus
+  275  if [ -f ~/.bashrc ]; then . ~/.bashrc; fi
+  276  source ~/.bashrc
+  277  cd; units
+  278  history 100 > history.txt
